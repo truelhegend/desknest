@@ -1,0 +1,46 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#F5F2EC"/>
+  <ellipse cx="600" cy="1045" rx="390" ry="42" fill="#00000018"/>
+  <g>
+    <!-- right side panel -->
+    <path d="M856 330 L956 396 L956 862 L856 796 Z" fill="#F1EDE6"/>
+    <!-- top surface -->
+    <path d="M244 240 L856 330 L956 396 L344 306 Z" fill="#F1EDE6"/>
+    <!-- main front body -->
+    <rect x="244" y="240" width="612" height="556" rx="18" fill="#FDFCFA"/>
+    <path d="M320 480 C360 620 430 540 460 660" stroke="#C9A227" stroke-width="2" fill="none" opacity="0.35"/>
+    <path d="M520 430 C560 660 590 490 620 700" stroke="#C9A227" stroke-width="2" fill="none" opacity="0.35"/>
+    <path d="M660 520 C700 620 760 580 790 660" stroke="#C9A227" stroke-width="2" fill="none" opacity="0.35"/>
+    <path d="M380 640 C420 580 670 700 700 620" stroke="#C9A227" stroke-width="2" fill="none" opacity="0.35"/>
+    
+    <!-- compartments (dark openings) -->
+    <rect x="292" y="300" width="170" height="160" rx="10" fill="#F1EDE6"/>
+    <rect x="480" y="300" width="150" height="160" rx="10" fill="#F1EDE6"/>
+    <rect x="648" y="300" width="150" height="160" rx="10" fill="#F1EDE6"/>
+    <!-- pens in left compartment -->
+    <rect x="318" y="298" width="14" height="120" rx="7" fill="#C9A227"/>
+    <rect x="342" y="318" width="14" height="100" rx="7" fill="#2F2F33"/>
+    <rect x="366" y="310" width="14" height="108" rx="7" fill="#E9A7B2"/>
+    <rect x="390" y="326" width="14" height="92" rx="7" fill="#C9A227"/>
+    <!-- sticky notes in middle compartment -->
+    <rect x="502" y="312" width="106" height="128" rx="6" fill="#FFF9F0" transform="rotate(-4 502 312)"/>
+    <rect x="516" y="330" width="86" height="120" rx="6" fill="#FFF3F5" transform="rotate(-2 516 330)"/>
+    <!-- pencil in right compartment -->
+    <rect x="676" y="308" width="12" height="132" rx="6" fill="#2F2F33"/>
+    <rect x="676" y="308" width="12" height="26" rx="6" fill="#C9A227"/>
+    <polygon points="682,308 676,318 688,318" fill="#E8E6E3"/>
+    <!-- gold trim top -->
+    <path d="M244 258 L856 348" stroke="#C9A227" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+    <!-- gold trim bottom -->
+    <rect x="244" y="770" width="612" height="12" rx="6" fill="#C9A227"/>
+    <!-- drawer -->
+    <rect x="292" y="490" width="506" height="120" rx="10" fill="#FFFFFF" opacity="0.92"/>
+    <rect x="292" y="490" width="506" height="14" rx="7" fill="#C9A227"/>
+    <circle cx="600" cy="550" r="18" fill="#F1EDE6"/>
+    <circle cx="600" cy="550" r="10" fill="#C9A227"/>
+    <!-- drawer inner shadow -->
+    <rect x="312" y="516" width="130" height="12" rx="6" fill="#0000000F"/>
+    <rect x="462" y="516" width="130" height="12" rx="6" fill="#0000000F"/>
+    <rect x="612" y="516" width="130" height="12" rx="6" fill="#0000000F"/>
+  </g>
+</svg>

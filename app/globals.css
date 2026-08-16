@@ -1,0 +1,154 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: 355 100% 99%;
+  --foreground: 330 14% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 330 14% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 330 14% 16%;
+  --primary: 0 0% 8%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 348 60% 94%;
+  --secondary-foreground: 340 25% 30%;
+  --muted: 350 45% 96%;
+  --muted-foreground: 330 8% 44%;
+  --accent: 348 55% 93%;
+  --accent-foreground: 340 28% 28%;
+  --destructive: 0 72% 48%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 350 28% 91%;
+  --input: 350 25% 88%;
+  --ring: 348 65% 80%;
+  --radius: 0.75rem;
+
+  /* DeskNest brand colors */
+  --brand-pink: 348 65% 82%;
+  --brand-pink-soft: 348 55% 94%;
+  --brand-gold: 42 66% 48%;
+  --brand-cream: 40 50% 97%;
+}
+
+.dark {
+  --background: 330 16% 8%;
+  --foreground: 350 30% 92%;
+  --card: 330 14% 11%;
+  --card-foreground: 350 30% 92%;
+  --popover: 330 14% 11%;
+  --popover-foreground: 350 30% 92%;
+  --primary: 0 0% 96%;
+  --primary-foreground: 0 0% 8%;
+  --secondary: 340 20% 18%;
+  --secondary-foreground: 350 40% 92%;
+  --muted: 330 12% 16%;
+  --muted-foreground: 340 10% 62%;
+  --accent: 340 22% 18%;
+  --accent-foreground: 350 40% 92%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 335 14% 20%;
+  --input: 335 14% 24%;
+  --ring: 348 65% 55%;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-brand-pink: var(--brand-pink);
+  --color-brand-pink-soft: var(--brand-pink-soft);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-cream: var(--brand-cream);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-fraunces);
+
+  --animate-fade-in: fade-in 0.3s ease-out;
+  --animate-scale-in: scale-in 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-slide-up: slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+::selection {
+  background: hsl(var(--brand-pink) / 0.4);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--brand-pink)) transparent;
+}
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: hsl(var(--brand-pink));
+  border-radius: 9999px;
+}
